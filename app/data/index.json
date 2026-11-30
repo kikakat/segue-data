@@ -1,0 +1,59 @@
+{
+  "generated": "2026-11-30T17:50:58Z",
+  "cats": [
+    {
+      "cat": "books",
+      "label": "Books",
+      "count": 7043,
+      "version": 1796053228,
+      "generated": "2026-11-30T15:40:28+00:00",
+      "source": "Open Library",
+      "credit": "Book data and covers from Open Library. Award lists from Wikidata. Bestseller lists: data provided by The New York Times."
+    },
+    {
+      "cat": "manga",
+      "label": "Manga",
+      "count": 2778,
+      "version": 1796053739,
+      "generated": "2026-11-30T15:48:59+00:00",
+      "source": "AniList",
+      "credit": "Manga data from AniList."
+    },
+    {
+      "cat": "tv",
+      "label": "TV shows",
+      "count": 1977,
+      "version": 1796054227,
+      "generated": "2026-11-30T15:57:07+00:00",
+      "source": "TMDB",
+      "credit": "This product uses the TMDB API but is not endorsed or certified by TMDB. Streaming data from JustWatch."
+    },
+    {
+      "cat": "movies",
+      "label": "Movies",
+      "count": 2609,
+      "version": 1796054994,
+      "generated": "2026-11-30T16:09:54+00:00",
+      "source": "TMDB",
+      "credit": "This product uses the TMDB API but is not endorsed or certified by TMDB. Streaming data from JustWatch."
+    },
+    {
+      "cat": "games",
+      "label": "Video games",
+      "count": 3500,
+      "version": 1796057982,
+      "generated": "2026-11-30T16:59:42+00:00",
+      "source": "IGDB",
+      "credit": "Game data from IGDB.com. Steam review scores from SteamSpy, Spanish summaries from the Steam store, some age ratings from RAWG (rawg.io)."
+    },
+    {
+      "cat": "music",
+      "label": "Music",
+      "count": 3000,
+      "version": 1796061043,
+      "generated": "2026-11-30T17:50:43+00:00",
+      "source": "ListenBrainz",
+      "credit": "Music data from ListenBrainz and MusicBrainz. Covers from the Cover Art Archive and Deezer, lengths from Deezer, descriptions and tags from Last.fm, trending albums from Apple Music's charts."
+    }
+  ]
+}
